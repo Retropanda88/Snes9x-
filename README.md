@@ -36,6 +36,14 @@ Crea la carpeta `/storage/emulated/0/work_dir/snes9x/` y copia ahí tus juegos (
 - Mantén pulsado un juego para marcarlo como favorito.
 - En el juego, la barra superior tiene rebobinar y avance rápido (mantener), pausa, menú, guardado y carga rápida.
 
+## Screenshots
+
+<p align="center">
+  <img src="Screenshot_2026-12-30-19-08-51-519_com.snes9x.jpg" width="30%" />
+  <img src="Screenshot_2026-12-30-19-09-01-029_com.snes9x.jpg" width="30%" />
+  <img src="Screenshot_2026-12-30-19-09-23-324_com.snes9x.jpg" width="30%" />
+</p>
+
 ### Mando
 
 Empareja el mando por Bluetooth antes de abrir la app. En **Sistema > Mando / Botones** toca una función y pulsa el botón. La asignación se guarda en `controles.txt`.
