@@ -1,0 +1,14 @@
+obj/
+*.o
+*.a
+*.so
+*.apk
+snes9x_app
+
+.c4droid/
+obj/
+*.o
+*.a
+*.so
+*.apk
+snes9x_app
